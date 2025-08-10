@@ -2,7 +2,7 @@
 
 The installation process is very simple, and there are three basic methods:
 
-### 1. Through the Foundry VTT Module Browser
+### 1. Through the Foundry VTT 
 On the main Foundry screen (before entering a world), go to the **Addon Modules** list and click **Install Module**.  
 Search for **Size Matters** — if you are using a compatible version of Foundry VTT, it will appear in the results.  
 Click **Install**.
